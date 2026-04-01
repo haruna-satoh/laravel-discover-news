@@ -1,0 +1,1 @@
+# laravel-discover-news
