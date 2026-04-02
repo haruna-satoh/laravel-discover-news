@@ -10,6 +10,10 @@ class SongController extends Controller
     public function index() {
     $songs = Song::all();
 
-    return view('song', compact('songs'));
+    return view('songs.index', compact('songs'));
 }
+
+    public function create() {
+        return view('songs.create');
+    }
 }
