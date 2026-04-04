@@ -21,3 +21,5 @@ Route::get('/', function () {
 Route::get('/song', [SongController::class, 'index']);
 
 Route::get('/create', [SongController::class, 'create']);
+
+Route::post('/songs', [SongController::class, 'store']);
