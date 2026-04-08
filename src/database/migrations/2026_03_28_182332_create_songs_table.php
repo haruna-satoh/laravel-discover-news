@@ -21,7 +21,7 @@ class CreateSongsTable extends Migration
             $table->string('type');
             $table->integer('members');
             $table->json('tags');
-            $table->string('youtube');
+            $table->string('youtube')->nullable();
             $table->text('description');
             $table->timestamps();
         });
